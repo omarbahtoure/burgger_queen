@@ -1,17 +1,27 @@
-# burgger_queen
+# Burger Queen — interface de menu de fast-food (Flutter)
 
-A new Flutter project.
+Écran d'accueil d'une application de restauration rapide, réalisé pour pratiquer la **construction d'interfaces Flutter** : mise en page, listes horizontales, cartes produits et gestion des images.
 
-## Getting Started
+## Contenu de l'interface
 
-This project is a starting point for a Flutter application.
+- **Bannière** de bienvenue avec mise en avant du « burger du chef ».
+- **Sections** défilant horizontalement : *En ce moment*, *Chaud devant*, *Les Accompagnements*.
+- **Cartes produits** (burgers, frites, boissons, desserts) avec photo, nom et prix.
+- Composants réutilisables (`sectionTitle`, cartes) pour éviter la duplication.
 
-A few resources to get you started if this is your first Flutter project:
+## Lancer le projet
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```bash
+flutter pub get
+flutter run
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Les visuels se trouvent dans `assets/images/`.
+
+## Stack
+
+Flutter · Dart · Material Design
+
+---
+
+**Oumar Bah Touré** — Software & AI Engineer · [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
