@@ -1,4 +1,4 @@
-# Burger Queen — interface de menu de fast-food (Flutter)
+# Burger Queen : interface de menu de fast-food (Flutter)
 
 Écran d'accueil d'une application de restauration rapide, réalisé pour pratiquer la **construction d'interfaces Flutter** : mise en page, listes horizontales, cartes produits et gestion des images.
 
@@ -22,6 +22,6 @@ Les visuels se trouvent dans `assets/images/`.
 
 Flutter · Dart · Material Design
 
----
+## Auteur
 
-**Oumar Bah Touré** — Software & AI Engineer · [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
+**Oumar Bah Touré**, Software & AI Engineer : [Portfolio](https://www.bahoumartoure.com) · [LinkedIn](https://www.linkedin.com/in/bahoumartoure)
